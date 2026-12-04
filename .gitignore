@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+.next/
+next-env.d.ts
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+.DS_Store
+# Lockfiles are deliberately not committed; each machine resolves its own.
+uv.lock
+package-lock.json
+dist/
+*.tsbuildinfo
