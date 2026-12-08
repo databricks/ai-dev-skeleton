@@ -70,4 +70,4 @@ Databricks Enterprise Applications Engineering. Open a GitHub issue in this repo
 
 ## Third-party notices
 
-No third-party code is vendored or bundled. Dependencies (FastAPI, uvicorn, pytest, Next.js, React, TypeScript) are installed from their public registries at run time under their own MIT and Apache-2.0 licenses.
+No third-party code is vendored or bundled. Dependencies are installed from their public registries at run time under their own licenses; see [NOTICE](NOTICE) for the list and attributions.

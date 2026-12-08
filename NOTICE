@@ -1,0 +1,42 @@
+Copyright (2026) Databricks, Inc. This Software includes software developed at Databricks (https://www.databricks.com/) and its use is subject to the included LICENSE file.
+
+Dependencies are grouped below by license. The full text of each license is available via the link in the section header.
+
+MIT License
+-----------
+
+This Software contains code from the following open source projects, licensed under the MIT license (https://opensource.org/licenses/MIT).
+
+Package: FastAPI
+Project URL: https://github.com/fastapi/fastapi
+Copyright: Copyright (c) 2018 Sebastián Ramírez
+
+Package: pytest
+Project URL: https://github.com/pytest-dev/pytest
+Copyright: Copyright (c) 2004 Holger Krekel and others
+
+Package: Next.js
+Project URL: https://github.com/vercel/next.js
+Copyright: Copyright (c) 2025 Vercel, Inc.
+
+Package: React
+Project URL: https://github.com/facebook/react
+Copyright: Copyright (c) Meta Platforms, Inc. and affiliates
+
+Apache License 2.0
+------------------
+
+This Software contains code from the following open source projects, licensed under the Apache License 2.0 license (https://www.apache.org/licenses/LICENSE-2.0).
+
+Package: TypeScript
+Project URL: https://github.com/microsoft/TypeScript
+Copyright: Copyright (c) Microsoft Corporation. All rights reserved.
+
+BSD 3-Clause License
+--------------------
+
+This Software contains code from the following open source projects, licensed under the BSD 3-Clause license (https://opensource.org/license/bsd-3-clause).
+
+Package: Uvicorn
+Project URL: https://github.com/Kludex/uvicorn
+Copyright: Copyright © 2017-present, Encode OSS Ltd. All rights reserved.
