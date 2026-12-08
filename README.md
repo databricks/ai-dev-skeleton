@@ -62,7 +62,7 @@ dashboard/
 
 ## License
 
-[Databricks License](LICENSE).
+[Databricks Candidate Evaluation License](LICENSE). Use is limited to candidates taking part in a Databricks hiring process.
 
 ## Maintainer
 
